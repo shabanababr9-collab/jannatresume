@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jannat | My Resume</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff7fc;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px #e9cde0;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #c02678;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: #c02678;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+    background: linear-gradient(135deg, #ffe1f1, #eee1ff);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h3 {
+    color: #c02678;
+    font-size: 23px;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    color: #35203e;
+    margin: 10px 0;
+}
+
+.hero-content h2 {
+    font-size: 27px;
+    color: #a52b83;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    line-height: 1.8;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #c02678;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 15px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #861b69;
+    transform: translateY(-4px);
+}
+
+.profile {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d946a2, #8561dc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    color: white;
+    border: 10px solid white;
+    box-shadow: 0 10px 35px #c9a0d4;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    color: #a52b83;
+    margin-bottom: 40px;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* SKILLS */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #ead5e8;
+    font-weight: bold;
+    color: #a52b83;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+    background: #ffe4f2;
+}
+
+/* EDUCATION */
+.education-box {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 750px;
+    border-left: 5px solid #c02678;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #ead5e8;
+}
+
+.education-box h3 {
+    color: #a52b83;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    background: linear-gradient(135deg, #ffe1f1, #eee1ff);
+}
+
+.contact p {
+    margin: 15px;
+    font-size: 17px;
+}
+
+/* FOOTER */
+footer {
+    background: #35203e;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .profile {
+        width: 220px;
+        height: 220px;
+        font-size: 75px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">JANNAT.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h3>Hello, Welcome to My Portfolio!</h3>
+
+        <h1>I'm Jannat</h1>
+
+        <h2>Web Developer & Creative Thinker</h2>
+
+        <p>
+            I am a passionate and creative individual who loves
+            learning new technologies, building beautiful websites
+            and exploring new opportunities.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+
+    <div class="profile">
+        J
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            My name is <b>Jannat</b>. I am a motivated and enthusiastic
+            person with an interest in web development and technology.
+            I enjoy creating attractive designs, learning new skills
+            and improving myself every day.
+
+            My goal is to build a successful career and contribute
+            my creativity and knowledge to meaningful projects.
+        </p>
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill">HTML5</div>
+
+        <div class="skill">CSS3</div>
+
+        <div class="skill">JavaScript</div>
+
+        <div class="skill">Web Design</div>
+
+        <div class="skill">Communication</div>
+
+        <div class="skill">Creative Thinking</div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+
+    <h2 class="section-title">My Education</h2>
+
+    <div class="education-box">
+        <h3>My Academic Background</h3>
+        <p>Degree: Add Your Degree Here</p>
+        <p>Institute: Add Your Institute Name</p>
+        <p>Year: Add Your Passing Year</p>
+    </div>
+
+    <div class="education-box">
+        <h3>My Learning Journey</h3>
+        <p>Learning HTML, CSS and JavaScript.</p>
+        <p>Interested in modern web development.</p>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>I'd love to hear from you!</p>
+
+    <p>📧 Email: yourname@email.com</p>
+
+    <p>📱 Phone: +92 XXX XXXXXXX</p>
+
+    <p>📍 Location: Pakistan</p>
+
+    <a href="mailto:yourname@email.com" class="btn">
+        Send Me an Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Jannat | All Rights Reserved 💗</p>
+</footer>
+
+<script>
+// Welcome message
+window.addEventListener("load", function() {
+    console.log("Welcome to Jannat's Portfolio!");
+});
+
+// Smooth section animation
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+sections.forEach(section => {
+    section.style.opacity = "0";
+    section.style.transform = "translateY(30px)";
+    section.style.transition = "all 0.8s ease";
+    observer.observe(section);
+});
+</script>
+
+</body>
+</html>
